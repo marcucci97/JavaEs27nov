@@ -6,7 +6,9 @@ public class ClienteTest {
 		Cliente mioCliente = new Cliente();
 		
 		mioCliente.clienteID = 123456789;
+		mioCliente.Preesistente = true;
 		mioCliente.totaleAcquisti = 58.73; 
+		
 		
 		// inizializzazione campi dell'istanza
 		mioCliente.displayInfoCliente();
